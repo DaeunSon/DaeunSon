@@ -8,18 +8,13 @@
 
 ---
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi👋🏻,+I'm+Son+Daeun;Java,+Spring+Boot+Backend+Developer👩🏻‍💻)](https://git.io/typing-svg)
-[![Velog Badge](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@sn15dueo/posts)
-
----
-
 ## 👩🏻‍💻 About Me
 
-외부에서 들어오는 불완전한 데이터와 트래픽 폭주에도 흔들리지 않는 구조를 만드는 백엔드 개발자입니다.
+한 건의 데이터도 어긋나지 않는 시스템을 만드는 백엔드 개발자입니다.
 
-- IoT 센서 수신 서버와 데이터 수집 파이프라인을 설계하고, 결과를 수치로 검증합니다
-- Spring Boot 기반 API 개발, 데이터베이스 설계, 동시성 제어에 관심이 많습니다
-- AI가 만든 결과를 그대로 믿지 않고 코드로 다시 확인하는 구조를 만듭니다
+- 동시 요청과 트래픽 폭주에도 데이터가 틀어지지 않도록 락과 Rate Limit으로 정합성을 지킵니다
+- 결과를 그대로 믿지 않고, 원본 데이터와 대조해 수치로 검증합니다
+- 결제·정산처럼 돈이 오가는 도메인의 트랜잭션, 동시성 제어, 장애 대응을 공부하고 있습니다
 
 ---
 
@@ -115,3 +110,5 @@
 
 ## 📫 Contact
 - 📧 Email: sn15dueo@naver.com
+
+[![Velog Badge](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@sn15dueo/posts)
