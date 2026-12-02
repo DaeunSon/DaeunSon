@@ -105,6 +105,12 @@
 
 ---
 
+## 📝 Blog
+
+[![velog](https://velo-card.profilecard.workers.dev/api?name=sn15dueo&theme=github_dark&width=600)](https://velog.io/@sn15dueo/posts)
+
+---
+
 ## 📊 GitHub Stats
 <img src="./profile-3d-contrib/profile-night-rainbow.svg?v=20260913b" alt="GitHub 3D contribution graph" />
 
